@@ -1,0 +1,5 @@
+kind: FEATURES
+body: 'resource/dns_svcb_record_set, resource/dns_https_record_set: New resources to manage SVCB and HTTPS records (RFC 9460)'
+time: 2026-12-08T11:06:53.862782281+01:00
+custom:
+    Issue: "712"
