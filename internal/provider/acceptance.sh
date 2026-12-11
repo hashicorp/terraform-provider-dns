@@ -34,7 +34,7 @@ export DNS_UPDATE_PORT=15353
 docker run --privileged --cgroupns=host -d --tmpfs /tmp --tmpfs /run \
 	-v /sys/fs/cgroup:/sys/fs/cgroup:rw \
 	-v /etc/localtime:/etc/localtime:ro \
-	-v $PWD/internal/provider/testdata/named.conf.none:/etc/named.conf:ro \
+	-v "$PWD"/internal/provider/testdata/named.conf.none:/etc/named.conf:ro \
 	-p 127.0.0.1:15353:53 \
 	-p 127.0.0.1:15353:53/udp \
 	--rm --name ns --hostname ns.example.com ns || failed
@@ -46,7 +46,7 @@ cleanup_docker
 docker run --privileged --cgroupns=host -d --tmpfs /tmp --tmpfs /run \
 	-v /sys/fs/cgroup:/sys/fs/cgroup:rw \
 	-v /etc/localtime:/etc/localtime:ro \
-	-v $PWD/internal/provider/testdata/named.conf.md5:/etc/named.conf:ro \
+	-v "$PWD"/internal/provider/testdata/named.conf.md5:/etc/named.conf:ro \
 	-p 127.0.0.1:15353:53 \
 	-p 127.0.0.1:15353:53/udp \
 	--rm --name ns --hostname ns.example.com ns || failed
@@ -58,7 +58,7 @@ cleanup_docker
 docker run --privileged --cgroupns=host -d --tmpfs /tmp --tmpfs /run \
 	-v /sys/fs/cgroup:/sys/fs/cgroup:rw \
 	-v /etc/localtime:/etc/localtime:ro \
-	-v $PWD/internal/provider/testdata/named.conf.sha256:/etc/named.conf:ro \
+	-v "$PWD"/internal/provider/testdata/named.conf.sha256:/etc/named.conf:ro \
 	-p 127.0.0.1:15353:53 \
 	-p 127.0.0.1:15353:53/udp \
 	--rm --name ns --hostname ns.example.com ns || failed
@@ -82,7 +82,7 @@ docker run --privileged --cgroupns=host -d --tmpfs /tmp --tmpfs /run \
 docker run --privileged --cgroupns=host -d --tmpfs /tmp --tmpfs /run \
 	-v /sys/fs/cgroup:/sys/fs/cgroup:rw \
 	-v /etc/localtime:/etc/localtime:ro \
-	-v $PWD/internal/provider/testdata/named.conf.kerberos:/etc/named.conf:ro \
+	-v "$PWD"/internal/provider/testdata/named.conf.kerberos:/etc/named.conf:ro \
 	-p 127.0.0.1:15353:53 \
 	-p 127.0.0.1:15353:53/udp \
 	--rm --name ns --hostname ns.example.com ns || failed
@@ -102,7 +102,7 @@ docker run --privileged --cgroupns=host -d --tmpfs /tmp --tmpfs /run \
 docker run --privileged --cgroupns=host -d --tmpfs /tmp --tmpfs /run \
 	-v /sys/fs/cgroup:/sys/fs/cgroup:rw \
 	-v /etc/localtime:/etc/localtime:ro \
-	-v $PWD/internal/provider/testdata/named.conf.kerberos:/etc/named.conf:ro \
+	-v "$PWD"/internal/provider/testdata/named.conf.kerberos:/etc/named.conf:ro \
 	-p 127.0.0.1:15353:53 \
 	-p 127.0.0.1:15353:53/udp \
 	--rm --name ns --hostname ns.example.com ns || failed
@@ -122,7 +122,7 @@ docker run --privileged --cgroupns=host -d --tmpfs /tmp --tmpfs /run \
 docker run --privileged --cgroupns=host -d --tmpfs /tmp --tmpfs /run \
 	-v /sys/fs/cgroup:/sys/fs/cgroup:rw \
 	-v /etc/localtime:/etc/localtime:ro \
-	-v $PWD/internal/provider/testdata/named.conf.kerberos:/etc/named.conf:ro \
+	-v "$PWD"/internal/provider/testdata/named.conf.kerberos:/etc/named.conf:ro \
 	-p 127.0.0.1:15353:53 \
 	-p 127.0.0.1:15353:53/udp \
 	--rm --name ns --hostname ns.example.com ns || failed
